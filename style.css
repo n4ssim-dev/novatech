@@ -1,0 +1,230 @@
+/* Couleurs de la charte graphique*/
+colors {
+    --lavender-grey: #8e9aafff;
+    --thistle: #cbc0d3ff;
+    --soft-blush: #efd3d7ff;
+    --lavender-veil: #feeafaff;
+    --lavender: #dee2ffff;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dee2ffff;
+}
+
+/* Styles pour le header */
+
+header {
+    background-color: #8e9aafff;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 a {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+header h1 .logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.nav-links {
+    width: 18%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    color: #fff;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-links a:hover{
+    opacity: 0.8;
+    transition: all 0.2s ease-in-out;
+    transform: scale(1.2);
+}
+
+/* Styles pour le main */
+
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 50px;
+}
+
+
+.welcome-section {
+    text-align: center;
+    padding: 50px 20px;
+    width: 45%;
+}
+
+h2 {
+    font-size: 36px;
+    color: #8e9aafff;
+}
+
+.welcome-section p {
+    font-size: 18px;
+    color: #333;
+    margin-top: 20px;
+}
+
+.welcome-buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-analyse {
+    background-color: #8e9aafff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-about {
+    background-color: #cbc0d3ff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+.btn-analyse:hover, .btn-about:hover {
+    opacity: 0.8;
+    transition: all 0.2s ease-in-out;
+    transform: scale(1.05);
+}
+
+.welcome-illustration {
+    width: 50%;
+    margin: 20px auto 0;
+    display: -ms-inline-grid;
+    border-radius: 10px;
+    overflow: hidden;
+    place-items: center;
+    transform: skewy(-15deg);
+}
+
+.welcome-illustration img {
+    width: 100%;
+    height: auto;
+    transform: skewy(15deg);
+}
+
+/* Styles pour la section home */
+
+.mission-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px 20px;
+}
+
+.mission-section .div-desc {
+    width: 800px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.missions {
+    font-size: 18px;
+    color: #333;
+    margin-top: 20px;
+    display: flex;
+    width: 80%;
+    margin: 50px auto 100px;
+}
+
+.mission{
+    flex: 1;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mission p {
+    margin-top: 15px;
+}
+
+/* Styles pour la section à propos */
+
+.about-section {
+    background-color: #dee2ffff;
+    padding: 50px 20px 10px;
+    text-align: center;
+}
+
+.about-section--slogan {
+    font-size: 24px;
+    color: #8e9aafff;
+    margin-bottom: 20px;
+}
+
+.about-section--description {
+    font-size: 18px;
+    color: #333;
+    width: 800px;
+    margin: 0 auto;
+}
+
+.team-section {
+    background-color: #dee2ffff;
+    padding: 10px 20px 50px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.team-member {
+    width: 250px;
+    margin: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.team-member img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* Styles pour le footer */
+
+footer {
+    background-color: #8e9aafff;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
