@@ -1,22 +1,23 @@
 # Charte graphique — NovaTech
 
-## Palette de couleurs
+## Couleurs
 
-| Nom            | Hex         | Usage principal                          |
-|----------------|-------------|------------------------------------------|
-| Lavender Grey  | `#8e9aaf`   | Header, footer, titres h2, boutons primaires |
-| Thistle        | `#cbc0d3`   | Boutons secondaires, accents             |
-| Soft Blush     | `#efd3d7`   | Réservé (accents doux)                   |
-| Lavender Veil  | `#feeafa`   | Réservé (fonds légers)                   |
-| Lavender       | `#dee2ff`   | Fond général de la page (`body`)         |
-| Blanc          | `#ffffff`   | Fond des cartes et tableaux              |
-| Texte courant  | `#333333`   | Paragraphes et contenus                  |
+- Gris-lavande `#8e9aaf` → couleur principale (header, footer, titres)
+- Mauve clair `#cbc0d3` → accents, boutons secondaires
+- Lavande `#dee2ff` → fond de page
+- Blanc `#ffffff` → fond des cartes
 
-## Typographie
+## Police
 
-- **Police** : `Arial, sans-serif` (système)
-- **Hiérarchie** :
-  - `h1` header logo : 24px, blanc, gras
-  - `h2` titres de section : 36px, `#8e9aaf`
-  - `h3` sous-titres : 22px, `#8e9aaf`
-  - `p` texte courant : 18px (sections), 14px (tableau), couleur `#333`
+Arial, sans-serif — sobre, lisible, rien de plus.
+
+## Ce qui revient partout
+
+- Cartes blanches avec `border-radius: 10px` et une légère ombre
+- Boutons arrondis, hover avec un léger zoom (`scale 1.05`) et fondu
+- Liens de nav qui grossissent au survol (`scale 1.2`)
+- Badges colorés pour catégoriser (rouge = danger/médical, vert = alimentaire, orange = urgence, bleu = reconnaissance)
+
+## Icônes
+
+Font Awesome 6 — utilisées dans la nav, les titres de sections et les boutons.
