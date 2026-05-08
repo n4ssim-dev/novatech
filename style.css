@@ -16,6 +16,9 @@ colors {
 body {
     font-family: Arial, sans-serif;
     background-color: #dee2ffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 /* Styles pour le header */
@@ -217,14 +220,171 @@ h2 {
     border-radius: 20px;
 }
 
+/* Styles pour la page analyse */
+
+.analyse-hero {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+.analyse-hero p {
+    font-size: 18px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.analyse-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto 60px;
+}
+
+.analyse-section h3 {
+    font-size: 22px;
+    color: #8e9aafff;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #cbc0d3ff;
+    padding-bottom: 8px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.drone-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    font-size: 14px;
+}
+
+.drone-table thead {
+    background-color: #8e9aafff;
+    color: #fff;
+}
+
+.drone-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.drone-table td {
+    padding: 10px 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.drone-table tbody tr:hover {
+    background-color: #f5f6ff;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.badge-medicale      { background-color: #fde8e8; color: #c0392b; }
+.badge-alimentaire   { background-color: #e8f8ec; color: #27ae60; }
+.badge-urgence       { background-color: #fff3e0; color: #e67e22; }
+.badge-reconnaissance{ background-color: #e8f0fe; color: #2980b9; }
+
+.badge-tir   { background-color: #fde8e8; color: #c0392b; }
+.badge-eclat { background-color: #fff3e0; color: #e67e22; }
+.badge-choc  { background-color: #e8f0fe; color: #2980b9; }
+
+.charts-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.chart-card {
+    flex: 1;
+    min-width: 260px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.chart-card h4 {
+    font-size: 15px;
+    color: #8e9aafff;
+    margin-bottom: 14px;
+}
+
+.chart-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.pdf-block {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 24px 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.pdf-icon {
+    font-size: 48px;
+    color: #c0392b;
+    flex-shrink: 0;
+}
+
+.pdf-block p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.btn-pdf {
+    display: inline-block;
+    background-color: #8e9aafff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-pdf:hover {
+    opacity: 0.85;
+    transform: scale(1.04);
+}
+
 /* Styles pour le footer */
 
 footer {
     background-color: #8e9aafff;
     color: white;
     text-align: center;
-    padding: 10px 0;
-    position: fixed;
-    width: 100%;
-    bottom: 0;
+    padding: 16px 30px;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+footer a {
+    color: #dee2ffff;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+footer a:hover {
+    opacity: 0.75;
 }
